@@ -1,0 +1,15 @@
+*.o
+
+# exeuctable names
+applut
+binarization
+comparison
+hist2cumhist
+hist2cumhisthistogram
+hist2im
+histogram
+histspecif
+inversion
+otsu
+rgb2gray
+thinning
